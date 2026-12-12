@@ -6,14 +6,14 @@
 
 **Team:** Tyler · Nathan · Carson
 
-**Links:** [GitHub](https://github.com/tmoessing/byu_aia_kaggle_triagegeist) · [Kaggle Competition](https://www.kaggle.com/competitions/triagegeist/overview)
+**Links:** [GitHub](https://github.com/tmoessing/byu-aia-kaggle-triagegeist) · [Kaggle Competition](https://www.kaggle.com/competitions/triagegeist/overview)
 
 ---
 
 ## File Structure
 
 ```
-byu_aia_kaggle_triagegeist/
+byu-aia-kaggle-triagegeist/
 │
 ├── main.py                        # Model training and evaluation
 │
